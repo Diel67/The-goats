@@ -10,6 +10,12 @@ This repository is for our branching and merge conflict activity.
 | Mike | Dev A | [@Diel67](https://github.com/Diel67)|
 | Raff | Dev 2 | [@RaffaeleTatel](https://github.com/RaffaeleTatel)|
 
+## Meeting Schedule
+
+|   Days   |  Time  | 
+| 11/24/26 | 7.00pm |
+| 11/25/26 | 3:25pm |
+| 11/26/26 | 8:10am | 
 
 ## Contact
 
