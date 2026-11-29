@@ -2,7 +2,7 @@
 
 ## About
 
-This repository is for our branching and merge conflict activity.
+We are from Grade 9 - Cesium and this is for our ComSci 3 Q2-FA4 with Sir Kyle Enorio as our teacher.
 
 ## Members
 
