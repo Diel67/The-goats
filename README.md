@@ -2,7 +2,7 @@
 
 ## About
 
-I am a scholar under Philippine Science High School SOCCKSARGEN Region Campus-Koronadal City.
+This repository is for our branching and merge conflict activity.
 
 ## Members
 
