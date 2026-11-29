@@ -2,7 +2,7 @@
 
 ## About
 
-This repository is for our branching and merge conflict activity.
+I am a scholar under Philippine Science High School SOCCSKSARGEN Region Campus in Koronadal City
 
 ## Members
 
