@@ -3,6 +3,7 @@
 ## About
 
 We are from Grade 9 - Cesium and this is for our ComSci 3 Q2-FA4 with Sir Kyle Enorio as our teacher.
+I am a scholar under Philippine Science High School SOCCSKSARGEN Region Campus in Koronadal City
 
 ## Members
 
