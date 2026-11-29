@@ -10,6 +10,12 @@ This repository is for our branching and merge conflict activity.
 | Mike | Dev A | [@Diel67](https://github.com/Diel67)|
 | Raff | Dev 2 | [@RaffaeleTatel](https://github.com/RaffaeleTatel)|
 
+## tools
+
+We use:
+-github
+-google
+-khub
 ## Meeting Schedule
 
 |   Days   |  Time  | 
