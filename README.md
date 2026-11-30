@@ -13,9 +13,9 @@ This repository is for our branching and merge conflict activity.
 ## tools
 
 We use:
--github
--google
--khub
+- github
+- google
+- khub
 ## Meeting Schedule
 
 |   Days   |  Time  | 
