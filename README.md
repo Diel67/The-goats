@@ -4,7 +4,7 @@
 
 [About](#about)
 [Members](#members)
-[Tools We Use](#tools-we-use)
+[Tools We Use](#tools)
 [Meeting Schedule](#meeting-schedule)
 [Contact](#contact)
 [Learning Goals](#learning-goals)
@@ -21,12 +21,12 @@ This repository is for our branching and merge conflict activity.
 | Mike Mendez | Dev A | [@Diel67](https://github.com/Diel67)|
 | Raffaele Tatel| Dev 2 | [@RaffaeleTatel](https://github.com/RaffaeleTatel)|
 
-## tools we use
+## tools
 
+We use:
 - github
 - google
 - khub
-
 ## Meeting Schedule
 
 |   Days   |  Time  | 
