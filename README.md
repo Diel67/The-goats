@@ -21,12 +21,12 @@ This repository is for our branching and merge conflict activity.
 | Mike Mendez | Dev A | [@Diel67](https://github.com/Diel67)|
 | Raffaele Tatel| Dev 2 | [@RaffaeleTatel](https://github.com/RaffaeleTatel)|
 
-## tools
+## tools we use
 
-We use:
 - github
 - google
 - khub
+
 ## Meeting Schedule
 
 |   Days   |  Time  | 
