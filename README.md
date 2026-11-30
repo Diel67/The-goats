@@ -12,7 +12,7 @@
 
 ## About
 
-This repository is for our branching and merge conflict activity.
+We are from Grade 9 - Cesium and this is for our Computer Science 3 - FA4 with Sir Kyle P. Enorio as our teacher.
 
 ## Members
 
