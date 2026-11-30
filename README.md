@@ -7,8 +7,9 @@ This repository is for our branching and merge conflict activity.
 ## Members
 
 | Name |Role| Github Username |
-| Mike | Dev A | [@Diel67](https://github.com/Diel67)|
-| Raff | Dev 2 | [@RaffaeleTatel](https://github.com/RaffaeleTatel)|
+| ---- | ---- |--- |
+| Mike Mendez | Dev A | [@Diel67](https://github.com/Diel67)|
+| Raffaele Tatel| Dev 2 | [@RaffaeleTatel](https://github.com/RaffaeleTatel)|
 
 ## tools
 
@@ -19,6 +20,7 @@ We use:
 ## Meeting Schedule
 
 |   Days   |  Time  | 
+|---|---|
 | 11/24/26 | 7.00pm |
 | 11/25/26 | 3:25pm |
 | 11/26/26 | 8:10am | 
