@@ -12,7 +12,8 @@
 
 ## About
 
-This repository is for our branching and merge conflict activity.
+We are scholars under Philippine Science High School SOCCSKARGEN Region Campus in Koronadal City.
+We are from Grade 9 - Cesium and this is for our Computer Science 3 - FA4 with Sir Kyle P. Enorio as our teacher.
 
 ## Members
 
