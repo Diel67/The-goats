@@ -12,7 +12,7 @@
 
 ## About
 
-This repository is for our branching and merge conflict activity.
+We are scholars under Philippine Science High School SOCCSKARGEN Region Campus in Koronadal City
 
 ## Members
 
