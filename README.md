@@ -12,7 +12,7 @@
 
 ## About
 
-We are scholars under Philippine Science High School SOCCSKARGEN Region Campus in Koronadal City
+We are scholars under Philippine Science High School SOCCSKARGEN Region Campus in Koronadal City.
 
 ## Members
 
